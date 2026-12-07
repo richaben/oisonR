@@ -37,7 +37,7 @@ add_oison_files <- function(oison_table, conn, ...) {
     dplyr::left_join(
       dplyr::tbl(
         bdd_oison,
-        dbplyr::in_schema("data", "file")
+        dbplyr::in_schema("oison_data", "file")
       ) %>%
         dplyr::filter(!is.na(observation_id)) %>%
         dplyr::select(observation_id, fichier_id = file_url) %>%
@@ -45,7 +45,7 @@ add_oison_files <- function(oison_table, conn, ...) {
         dplyr::bind_rows(
           dplyr::tbl(
             bdd_oison,
-            dbplyr::in_schema("data", "file")
+            dbplyr::in_schema("oison_data", "file")
           ) %>%
             dplyr::filter(is.na(observation_id)) %>%
             dplyr::select(observation_id = sound_observation_id, fichier_id = file_url) %>%
