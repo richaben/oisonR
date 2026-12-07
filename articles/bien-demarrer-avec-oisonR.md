@@ -10,6 +10,7 @@ des données et mises en formes dans des formats exploitables).
 #### Installation et chargement
 
 ``` r
+
 # install.packages("devtools")
 devtools::install_github("richaben/oisonR", build_vignettes = TRUE)
 
@@ -45,6 +46,7 @@ de connexion sont bien sauvegardées et stockées dans l’environnement `R`
 de l’utilisateur:
 
 ``` r
+
 ## pour vérifier les éléments de connexion via l'api
 check_acces_oison_api()
 
@@ -61,6 +63,7 @@ vérifiables et utilisables par les fonctions* `check_acces_oison_***()`.
 1.  Connexion via l’API
 
 ``` r
+
 ## 1° - ouvrir le fichier de configuration de l'environnement R avec la fonction :
 usethis::edit_r_environ()
 
@@ -80,6 +83,7 @@ Sys.getenv('OISON_PASSWORD')
 ⚠ *Requiert d’avoir la bonne configuration (les bons paramètres)*
 
 ``` r
+
 ## 1° - ouvrir le fichier de configuration de l'environnement R avec la fonction :
 usethis::edit_r_environ()
 

@@ -19,6 +19,7 @@ La version de développement sur [GitHub](https://github.com/) (*le
 package* `devtools` *est à installer si nécessaire*).
 
 ``` r
+
 # install.packages("devtools")
 devtools::install_github("richaben/oisonR", build_vignettes = TRUE)
 ```
@@ -26,6 +27,7 @@ devtools::install_github("richaben/oisonR", build_vignettes = TRUE)
 Pour charger le package `oisonR` :
 
 ``` r
+
 library(oisonR)
 ```
 

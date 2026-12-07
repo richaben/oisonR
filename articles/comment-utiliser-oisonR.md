@@ -8,6 +8,7 @@ Quelques packages sont nécessaires pour exécuter les exemples
 ci-dessous.
 
 ``` r
+
 library(oisonR)
 library(sf)
 library(dplyr)
@@ -44,6 +45,7 @@ correspondant à la région, et la convertir en chaîne de caractères
 utilisables pour la requête spatiale.
 
 ``` r
+
 geom_BZH <-
   COGiter::regions_geo %>%
   # filtre sur BZH
@@ -54,12 +56,13 @@ geom_BZH <-
 ```
 
 Le début de la géométrie prend la forme suivante : MULTIPOLYGON
-(((286722.7 6725074, 287611.2 6724914, 288375.7 6724036, 289794 6724164,
-290204.4 67246…..
+(((151242.6 6775399, 151046.1 6776972, 150464.7 6779980, 149920.6
+6781836, 149145.6 678…..
 
 ##### 2. Récupération des données *observations taxons*
 
 ``` r
+
 # a) connexion
 bdd_oison <- start_sql_connexion()
 
@@ -76,6 +79,7 @@ Le résultat de la requête est un objet de type `data.frame`. Les noms de
 colonnes peuvent être obtenus de la façon suivante :
 
 ``` r
+
 oison_BZH %>% 
   names()
 ```
@@ -96,6 +100,7 @@ colonne `nom_vernaculaire` et (ii) de la nouvelle colonne `annee` (créée
 à partir de la colonne `date`) :
 
 ``` r
+
 oison_BZH_ecrevisse_2023 <-
   oison_BZH %>% 
   # detection pattern 'creviss' et filtre
@@ -114,6 +119,7 @@ Pour une réutilisation en analyse spatiale, la colonne `geometry` doit
 du package `sf`.
 
 ``` r
+
 oison_BZH_ecrevisse_2023_sf <-
   oison_BZH_ecrevisse_2023 %>% 
   sf::st_as_sf()
@@ -124,6 +130,7 @@ package `mapview` (*à noter qu’il ne s’agit pas des vraies données dans
 l’exemple ci-dessous…* 🕶) :
 
 ``` r
+
 oison_BZH_ecrevisse_2023_sf %>% 
   mapview::mapview()
 ```
@@ -141,6 +148,7 @@ L’export sous différents formats est possible, dont le format
 > polygones, lignes, …).
 
 ``` r
+
 sf::write_sf(oison_BZH_ecrevisse_2023_sf, 
              "D:/oison_BZH_ecrevisse_2023.gpkg", 
              driver = "GPKG")
@@ -165,6 +173,7 @@ milieu* sur la zone géographique de la région Bretagne, en utilisant
 l’objet précédemment créé (`geom_BZH` ; cf. ci-dessus) :
 
 ``` r
+
 # a) connexion
 bdd_oison <- start_sql_connexion()
 
@@ -181,6 +190,7 @@ Le résultat de la requête est de nouveau un objet de type `data.frame`.
 Les noms de colonnes peuvent être obtenus de la façon suivante :
 
 ``` r
+
 oison_milieu_BZH %>% 
   names()
 ```
@@ -220,6 +230,7 @@ l’API.
 ##### Consultation simple sur l’année 2022 (avec `collect_all = FALSE`)
 
 ``` r
+
 get_taxon_dpt(
   dpt_code = "27",
   login = "john.doe@ofb.gouv.fr",
@@ -234,6 +245,7 @@ get_taxon_dpt(
 ##### Récupération des données sur l’année 2022 (avec `collect_all = TRUE`)
 
 ``` r
+
 oison_27_df <- 
   get_taxon_dpt(
   dpt_code = "27",
@@ -248,6 +260,7 @@ Le résultat de la requête est de nouveau un objet de type `data.frame`.
 Les noms de colonnes peuvent être obtenus de la façon suivante :
 
 ``` r
+
 oison_27_df %>% 
   names()
 ```
@@ -277,6 +290,7 @@ Le polygone peut :
   de travail pour la requête.
 
 ``` r
+
 get_taxon_polygon(
   login = "john.doe@ofb.gouv.fr",
   mdp = "mon_mdp",
