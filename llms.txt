@@ -92,6 +92,9 @@ du package.
   : Fonction pour créer un tableau taxon issu d'un dump OISON
 - [`outil_selection_zone()`](https://richaben.github.io/oisonR/reference/outil_selection_zone.md)
   : Outil interactif pour tracer une zone (type polygone)
+- [`plot_bilan_obs_evol()`](https://richaben.github.io/oisonR/reference/plot_bilan_obs_evol.md)
+  : Graphique de l'évolution annuelle du nombre d'observations OISON
+  pour une région
 - [`plot_bilan_obs_reg()`](https://richaben.github.io/oisonR/reference/plot_bilan_obs_reg.md)
   : Graphique du nombre d'observations OISON par région
 - [`start_sql_connexion()`](https://richaben.github.io/oisonR/reference/start_sql_connexion.md)
