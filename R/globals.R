@@ -142,7 +142,8 @@ globalVariables(unique(
     # add_oison_img_files:
     "file_url",
     "sound_observation_id",
-    "bdd_oison"
+    "bdd_oison",
+    ".data"
 
   )
 ))
