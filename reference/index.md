@@ -16,6 +16,11 @@
 - [`add_type_geometrie()`](https://richaben.github.io/oisonR/reference/add_type_geometrie.md)
   : Ajoute une colonne contenant le type de geometrie pour les
   observations
+- [`calc_obs_annuel()`](https://richaben.github.io/oisonR/reference/calc_obs_annuel.md)
+  : Compter les observations OISON par année, régions et types
+  d'observations
+- [`calc_obs_annuel_cum()`](https://richaben.github.io/oisonR/reference/calc_obs_annuel_cum.md)
+  : Cumuler les observations OISON sur la période
 - [`check_acces_oison_api()`](https://richaben.github.io/oisonR/reference/check_acces_oison_api.md)
   : Test si les accès à l'API OISON sont bien renseignés
 - [`check_acces_oison_sql()`](https://richaben.github.io/oisonR/reference/check_acces_oison_sql.md)
