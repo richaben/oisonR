@@ -11,13 +11,13 @@ Source:
 [`DESCRIPTION`](https://github.com/richaben/oisonR/blob/master/DESCRIPTION)
 
 Richard B (2026). *oisonR: R Package pour collecter et utiliser les
-données OISON*. R package version 0.3.2,
+données OISON*. R package version 0.4.0,
 <https://github.com/richaben/oisonR>.
 
     @Manual{,
       title = {oisonR: R Package pour collecter et utiliser les données OISON},
       author = {Benoit Richard},
       year = {2026},
-      note = {R package version 0.3.2},
+      note = {R package version 0.4.0},
       url = {https://github.com/richaben/oisonR},
     }
