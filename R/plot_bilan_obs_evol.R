@@ -45,8 +45,6 @@ plot_bilan_obs_evol <- function(
     largeur = 10,
     hauteur = 6
 ) {
-  # Objets internes (non exportés) d'oisonR
-  couleurs_oison <- couleurs_oison
 
   verifier_colonnes(
     bilan_annuel,
