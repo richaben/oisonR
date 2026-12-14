@@ -21,6 +21,9 @@ Imports:
     dplyr,
     furrr,
     geojsonsf,
+    ggiraph,
+    ggplot2,
+    ggtext,
     glue,
     httr,
     jsonify,
@@ -38,6 +41,7 @@ Imports:
     shiny,
     stringi,
     stringr,
+    systemfonts,
     tibble,
     tidyr,
     tidyselect

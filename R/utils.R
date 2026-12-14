@@ -2,6 +2,23 @@
 ### Fonctions utiles
 ####-----------------------------####
 
+#' Couleurs des types d'observation OISON
+#'
+#' Utilisées pour les barres, le titre et l'infobulle.
+#' @noRd
+couleurs_oison <- c(taxons = "#20ab72", milieux = "#e06b25")
+
+
+#' Checke si la police est installé
+#'
+#' @noRd
+fonts_existe <- function(fonts) {
+  fonts %in% c(
+    systemfonts::system_fonts()$family,   # polices installées sur le poste
+    systemfonts::registry_fonts()$family  # polices enregistrées par le package
+  )
+}
+
 #' Tableau nombres min et max à requêter
 #'
 #' @noRd

@@ -29,15 +29,15 @@ calc_obs_annuel_cum <- function(df_obs) {
 
   periode <- range(df_obs$annee)
 
-  df_obs |>
+  df_obs %>%
     dplyr::summarise(
       n = sum(.data$n),
       .by = c("type_obs", "code_insee_de_la_region", "nom_reg")
-    ) |>
+    ) %>%
     dplyr::mutate(
       n_tot = sum(.data$n),
       .by = c("code_insee_de_la_region", "nom_reg")
-    ) |>
-    dplyr::mutate(annee_min = periode[[1]], annee_max = periode[[2]]) |>
+    ) %>%
+    dplyr::mutate(annee_min = periode[[1]], annee_max = periode[[2]]) %>%
     dplyr::arrange(dplyr::desc(.data$n_tot), .data$type_obs)
 }
