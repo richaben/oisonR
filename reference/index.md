@@ -44,6 +44,8 @@
   : Fonction pour créer un tableau taxon issu d'un dump OISON
 - [`outil_selection_zone()`](https://richaben.github.io/oisonR/reference/outil_selection_zone.md)
   : Outil interactif pour tracer une zone (type polygone)
+- [`plot_bilan_obs_reg()`](https://richaben.github.io/oisonR/reference/plot_bilan_obs_reg.md)
+  : Graphique du nombre d'observations OISON par région
 - [`start_sql_connexion()`](https://richaben.github.io/oisonR/reference/start_sql_connexion.md)
   : Démarre une connexion à OISON via la base de données SQL
 - [`stop_sql_connexion()`](https://richaben.github.io/oisonR/reference/stop_sql_connexion.md)
